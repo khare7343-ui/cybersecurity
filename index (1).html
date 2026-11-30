@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cyber Security Awareness by Cyber Rushi</title>
+
+<style>
+
+body{
+background:black;
+color:lime;
+font-family:monospace;
+text-align:center;
+}
+
+/* Background animation */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background: repeating-linear-gradient(
+0deg,
+rgba(0,255,0,0.1) 0px,
+rgba(0,255,0,0.1) 1px,
+transparent 1px,
+transparent 2px
+);
+animation:move 5s linear infinite;
+z-index:-1;
+}
+
+@keyframes move{
+0%{transform:translateY(0);}
+100%{transform:translateY(100px);}
+}
+
+h1{
+color:red;
+text-shadow:0 0 10px red;
+}
+
+.box{
+border:2px solid lime;
+padding:20px;
+margin:20px;
+border-radius:10px;
+box-shadow:0 0 10px lime;
+}
+
+button{
+background:black;
+color:lime;
+border:2px solid lime;
+padding:10px 20px;
+cursor:pointer;
+}
+
+button:hover{
+background:lime;
+color:black;
+}
+
+input{
+padding:10px;
+margin:10px;
+}
+
+/* Footer */
+footer{
+margin-top:20px;
+color:gray;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🔐 Cyber Security Awareness by Cyber Rushi</h1>
+
+<div class="box">
+<h2>Strong Password</h2>
+<p>Use a mix of letters, numbers, and symbols.</p>
+</div>
+
+<div class="box">
+<h2>Phishing Alert</h2>
+<p>Do not click on unknown or suspicious links.</p>
+</div>
+
+<div class="box">
+<h2>OTP Safety</h2>
+<p>Never share your OTP with anyone.</p>
+</div>
+
+<div class="box">
+<h2>Password Strength Checker</h2>
+
+<input type="text" id="pass" placeholder="Enter your password">
+
+<br>
+
+<button onclick="check()">Check Strength</button>
+
+<p id="result"></p>
+
+</div>
+
+<footer>
+<p>⚡ Created by Cyber Rushi ⚡</p>
+</footer>
+
+<script>
+
+function check(){
+
+let p = document.getElementById("pass").value;
+
+if(p.length < 6){
+document.getElementById("result").innerHTML = "Weak Password ❌";
+}
+else if(p.length < 10){
+document.getElementById("result").innerHTML = "Medium Password ⚠️";
+}
+else{
+document.getElementById("result").innerHTML = "Strong Password ✅";
+}
+
+}
+
+</script>
+
+</body>
+</html>
